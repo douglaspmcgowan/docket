@@ -4,7 +4,7 @@
   "files": [
     {
       "path": "AGENTS.md",
-      "sha256": "a26f39c35e9bf598956b4408e9100e9d6f8fb56b1977c42c5826571361083b78"
+      "sha256": "70988f25d12a4540427ea501cf1c703fe128ca08b4553ef320cde46e454607f9"
     },
     {
       "path": "CLAUDE.md",
@@ -16,11 +16,19 @@
     },
     {
       "path": "DESIGN.md",
-      "sha256": "bcdd5c2e2bc95df7a756e7c2a6fe46e76aed6c3b9d705d4216a18d4ae6a8bea4"
+      "sha256": "5efc52ed13ec511c9e2917fdbc8a851d7986b1c546033a69da764ab73a7ca43b"
     },
     {
-      "path": "MAP.md",
-      "sha256": "9afc13d108771557bedf656cbff4067359821daa1acaade257acb0d3ae153ca1"
+      "path": "TASK.md",
+      "sha256": "1bbbf73c6d43eb84e168ae2298b46e8929f18e1bbea6f4a078100c4bcb4de5c2"
+    },
+    {
+      "path": "LOG.md",
+      "sha256": "68e0da410f2cc0d24239b67b6c807094a50f2f6a557c5c86300aa8cae3187269"
+    },
+    {
+      "path": "BACKBURNER.md",
+      "sha256": "15d52340133d5c77362717623ae506e7e71c90a070109bdfa885535dac0c4cf4"
     },
     {
       "path": "MEMORY.md",
@@ -28,11 +36,11 @@
     },
     {
       "path": "skills-manifest.json",
-      "sha256": "d92a19b28d8c63a81b08729bb79c26e09b1ecdbc7900ca63556fc465d9e4dd42"
+      "sha256": "20b4e2a76c8cebfecbc3a712943420bdf0598c1029f20af47d788d380c178c9d"
     },
     {
       "path": "data-manifest.yaml",
-      "sha256": "d3dd62709adf66de2835f0d642baec75c2b67a098754c8b6d1903baeb52a8958"
+      "sha256": "6f72bba56af6f0356583eef485d65b587eaf37bd77d88aec461af9caa25470a9"
     },
     {
       "path": "secret-manifest.json",
@@ -40,7 +48,7 @@
     },
     {
       "path": "secret-manifest.md",
-      "sha256": "8c87a5c519e8013880c00ae17254cc88ba431d0b9aa09e6fd276c939511235f0"
+      "sha256": "9d0c5f50f3632a31f9d1246e048bf12c4a376653689299f5c9c89ace2cd93ab5"
     },
     {
       "path": ".env.example",
@@ -61,6 +69,10 @@
     {
       "path": ".agents\\skill-pathways.json",
       "sha256": "33d529030f3723bc185f94090cf9fcd1007646f9c7d15a76f962104aa78a3b9b"
+    },
+    {
+      "path": "PRODUCT.md",
+      "sha256": "783f939e3201afb15fc205db852191a701dbc0db7510388488d4848a4a698749"
     }
   ]
 }

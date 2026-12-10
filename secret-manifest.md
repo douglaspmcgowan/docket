@@ -19,4 +19,4 @@ This generated view contains variable names and operating metadata only. Secret 
 | `START_PATH` | Optional initial route for the local UI | local environment | loopback UI | Douglas | review when UI routing changes | local-server.js | optional-configuration |
 
 Canonical source: `secret-manifest.json`
-Refresh: `C:\Users\dougl\.agents\tools\Update-SecretManifest.cmd -Repository <repo>`
+Refresh: `%USERPROFILE%\.agents\tools\Update-SecretManifest.cmd -Repository <repo>`
